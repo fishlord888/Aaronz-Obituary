@@ -1,0 +1,167 @@
+
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Quantico", sans-serif;
+    min-height: 100dvh;
+    font-weight: 500;
+    font-size: large;
+    color: white;
+}
+
+.outline{
+    display: flex;
+    background-color: #CBBEBD;
+}
+
+.leftcolumn{
+    display: flex;
+    flex: 1;
+}
+
+.middlecolumn{
+    display: flex;
+    flex: 4;
+    flex-direction: column;
+    min-height: 100dvh;
+}
+
+.rightcolumn{
+    display: flex;
+    flex: 1;
+    background-color: #CBBEBD;
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+}
+
+li {
+  padding: 0px;
+  margin: 0px;
+  font-style: italic;
+  list-style-type: none;
+}
+
+.header {
+    display: flex;
+    background-color: #6F4F4D;
+    font-size: x-large;
+    color: whitesmoke;
+    font-weight: bold;
+    height: 5vh;
+    align-items: center;
+    padding-left: 40px;
+    list-style-type: none; 
+}
+
+.below_header{
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: #9A8989;
+color: white;
+}
+
+.image{
+    display: flex;
+    justify-content: center;
+    background-color: #9A8989;
+}
+.image_border{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 10px solid #6F4F4D; /* Outer wooden-style frame */
+    border-radius: 8px;
+    padding: 15px;              /* Space between image and frame (the mat) */
+    background-color: #CBBEBD;  /* Color of the mat */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Adds depth */
+    margin-bottom: 20px;
+}
+img.photo_of_aaronz{
+    height: 305;
+    width: 625;
+}
+
+div.mainbody{
+    background-color: #6F4F4D;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 15vh;
+
+}
+
+p.mainbody{
+    background-color: #6F4F4D;
+    text-decoration: underline;
+    text-underline-offset:  8px;
+    text-decoration-thickness: 3px;
+    font-size: x-large;
+}
+
+.box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;              /* Space between image and frame (the mat) */
+    background-color: #9A8989;  /* Color of the mat */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Adds depth */
+    width: 185px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;              /* Space between image and frame (the mat) */
+    background-color: #9A8989;  /* Color of the mat */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Adds depth */
+    width: 300px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.footer{
+    color: white;
+
+}
+
+li.head{
+    font-size: larger;
+    font-weight: bold;
+    font-style: normal;
+    list-style-type: none;
+    margin-bottom: 15px;
+    margin-right: 5px;
+}
+
+
+.achievements{
+    display: flex;
+    flex-direction: column;
+    background-color: #6F4F4D;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 15vh;
+}
+
+.space_after{
+    margin-bottom: 80px;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    color: whitesmoke;
+    background-color: #1F1C1C;
+    height: 3vh;
+    padding-left: 10px;
+}
